@@ -183,7 +183,9 @@ body.mostrar-viab .viab{display:inline-block}
 .rodape__base{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:var(--t-xs);color:#A99590}
 
 @media (max-width:960px){
-  .menu,.topo__esq .so-desk{display:none}
+  .menu,.so-desk{display:none}
+  .topo__esq,.topo__dir{gap:0}
+  .icone-btn{width:42px;height:42px}
   .menu-btn{display:grid}
   .logo img{height:24px}
   :root{--header-h:60px}
@@ -198,6 +200,7 @@ body.mostrar-viab .viab{display:inline-block}
   .b2b-flut{right:80px;bottom:24px}
   .b2b-flut__btn .txt-long{display:none}
   .aviso{left:12px;right:12px;max-width:none}
-  .ferramentas{left:10px;bottom:10px}
-  .ferramentas a,.ferramentas button{height:36px;padding:0 12px}
+  .ferramentas{left:10px;bottom:24px}
+  .ferramentas a{display:none}
+  .ferramentas button{height:36px;padding:0 12px;font-size:11px}
 }

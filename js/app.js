@@ -97,7 +97,7 @@ function montarRodape(){
         <div><h4>Contato</h4><a href="tel:+5519999899057">(19) 99989-9057</a><a href="${wa('Olá!')}" target="_blank" rel="noopener">WhatsApp (19) 99681-0280</a><a href="mailto:radha@radhajoias.com">radha@radhajoias.com</a><a>Segunda a sexta, 8h30 às 18h</a>
           <div class="pagamentos"><span>Pix</span><span>Visa</span><span>Mastercard</span><span>Elo</span><span>Amex</span></div></div>
       </div>
-      <div class="rodape__base"><span>© 2026 Radha Ltda · CNPJ 64.777.827/0001-99 · Limeira, SP</span><span>Proposta de layout · demonstração</span></div>
+      <div class="rodape__base"><span>© 2026 Radha Ltda · CNPJ 64.777.827/0001-99 · Limeira, SP</span><a href="relatorio.html" style="display:inline;color:inherit;text-decoration:underline">Relatório da proposta</a></div>
     </div>
   </footer>
   <a class="zap" href="${wa('Olá!')}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">${ico('zap')}</a>
@@ -106,7 +106,7 @@ function montarRodape(){
     <button class="b2b-flut__btn" aria-expanded="false" aria-controls="b2b">${ico('loja','ico-s')}<span>Atacado<span class="txt-long"> e revenda</span></span></button>
     <button class="b2b-flut__x" aria-label="Fechar atalho de atacado">${ico('fechar','ico-s')}</button>
   </div>
-  <div class="ferramentas"><button id="btn-viab" aria-pressed="false">Ver viabilidade BW</button><a href="relatorio.html">Relatório</a></div>
+  <div class="ferramentas"><button id="btn-viab" aria-pressed="false">Viabilidade BW</button><a href="relatorio.html">Relatório</a></div>
   <div class="veu" id="veu"></div>
   <aside class="sacola" id="sacola" aria-label="Sacola">
     <div class="sacola__topo"><h3>Sua sacola</h3><button class="icone-btn" aria-label="Fechar sacola" data-fecha>${ico('fechar')}</button></div>
