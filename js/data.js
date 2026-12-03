@@ -14,11 +14,11 @@ const BANNERS = [
 
 const PRODUTOS = [
   ['co1','Colar entrelaçado com zircônia','Semijoia','colar','colar-entrelacado-com-zirconia-semijoias-1796154354.8124.jpg',719.90,{paloma:1}],
-  ['co2','Colar cordão baiano cravejado','Semijoia','colar','colar-cordao-baiano-cravejado-semijoias-1796220020.2745.jpg',999.90,{paloma:1}],
-  ['br1','Brinco entrelaçado zircônia','Semijoia','brinco','brinco-entrelacado-zirconia-semijoias-1796222335.0846.jpg',379.90,{paloma:1}],
   ['an1','Anel statement dourado fosco organic','Semijoia','anel','anel-statement-dour-fosco-organic-semijoias-1791567913.5241.jpg',195.00,{paloma:1}],
-  ['pu1','Pulseira capri','Semijoia','pulseira','pulseira-capri-1789156512.9347.jpg',369.90,{paloma:1}],
+  ['br1','Brinco entrelaçado zircônia','Semijoia','brinco','brinco-entrelacado-zirconia-semijoias-1796222335.0846.jpg',379.90,{paloma:1}],
   ['co3','Colar pingente duplo redondo','Semijoia','colar','colar-pingente-duplo-redondo-semijoias-1794843333.2675.jpg',99.80,{paloma:1}],
+  ['pu1','Pulseira capri','Semijoia','pulseira','pulseira-capri-1789156512.9347.jpg',369.90,{paloma:1}],
+  ['co2','Colar cordão baiano cravejado','Semijoia','colar','colar-cordao-baiano-cravejado-semijoias-1796220020.2745.jpg',999.90,{paloma:1}],
   ['pu2','Pulseira elo liso','Semijoia','pulseira','pulseira-elo-liso-1789154112.9268.jpg',289.90,{paloma:1}],
   ['br2','Brinco lapidação ilusion','Semijoia','brinco','brinco-lapidacao-ilusion-semijoias-1791475217.348.jpg',49.90,{}],
   ['an2','Anel ajustável zircônia gota','Semijoia','anel','anel-ajustavel-zirconia-gota-1788287119.3195.jpg',79.90,{}],
