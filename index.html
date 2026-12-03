@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/img/natal-paloma-desktop.jpg" media="(min-width:961px)">
 <link rel="preload" as="image" href="assets/img/natal-paloma-mobile.jpg" media="(max-width:960px)">
-<link rel="stylesheet" href="css/tokens.css?v=12"><link rel="stylesheet" href="css/base.css?v=12"><link rel="stylesheet" href="css/components.css?v=12"><link rel="stylesheet" href="css/pages.css?v=12">
+<link rel="stylesheet" href="css/tokens.css?v=13"><link rel="stylesheet" href="css/base.css?v=13"><link rel="stylesheet" href="css/components.css?v=13"><link rel="stylesheet" href="css/pages.css?v=13">
 </head>
 <body>
 <div id="cabecalho"></div>
@@ -85,7 +85,7 @@
     <span class="viab i">APPS · Tags de Fretes, Listas de Presentes + NATIVO · Embalagens</span>
     <div class="wrap presente__grade">
       <div><h2 class="h-sec" id="t-pres">Presente certo, na data certa</h2><p class="lead" style="margin-top:12px">Para quem vai presentear no Natal: o site avisa se a peça chega a tempo e deixa embrulhar para presente na hora da compra.</p><a class="btn btn--cheio" style="margin-top:24px" href="categoria.html">Escolher um presente</a></div>
-      <div><div class="nota-opcao"><b>Opção para a Radha avaliar.</b> Se quiserem oferecer embalagem de presente, isso precisa ser bem definido antes. Há dois caminhos:<ul style="margin:8px 0 6px 18px"><li><b>Uma embalagem única:</b> uma sacola exclusiva de presente, igual para qualquer peça. Mais simples para a cliente e para separar o pedido.</li><li><b>Uma embalagem por tipo de peça:</b> caixa de anel, caixa de colar, saquinho de brinco. Mais caprichado, mas cada peça precisa estar ligada à sua embalagem para não haver erro no pedido.</li></ul>A escolha define como isso aparece no carrinho e chega no pedido, sem atrapalhar o fluxo de vendas atual.</div><div class="presente__lista" id="presente"></div></div>
+      <div><p class="nota-opcao"><b>Opção para a Radha avaliar.</b> Se quiserem oferecer embalagem de presente, vale definir antes como ela vai funcionar. Pode ser uma sacola exclusiva de presente, igual para qualquer peça, que é mais simples para a cliente e para separar o pedido. Ou uma embalagem para cada tipo de peça, como caixa de anel, caixa de colar ou saquinho de brinco, que fica mais caprichado, mas exige que cada peça esteja ligada à sua embalagem para não ter erro no pedido. Essa escolha define como tudo aparece no carrinho e chega no pedido, sem atrapalhar as vendas de hoje.</p><div class="presente__lista" id="presente"></div></div>
     </div>
   </section>
 
@@ -112,8 +112,8 @@
 </main>
 
 <div id="rodape"></div>
-<script src="js/data.js?v=12"></script>
-<script src="js/app.js?v=12"></script>
+<script src="js/data.js?v=13"></script>
+<script src="js/app.js?v=13"></script>
 <script>
 /* Banners */
 $('#hero').innerHTML = '<span class="viab n">NATIVO · Banners (desktop e mobile)</span>' + BANNERS.map((b,i)=>`<a class="hero__slide ${i?'':'on'}" href="${b.link}"><picture><source media="(max-width:960px)" srcset="${b.m}"><img src="${b.d}" alt="${b.alt}" width="1920" height="600" ${i?'loading="lazy"':'fetchpriority="high"'}></picture></a>`).join('')
