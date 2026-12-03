@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/img/natal-paloma-desktop.jpg" media="(min-width:961px)">
 <link rel="preload" as="image" href="assets/img/natal-paloma-mobile.jpg" media="(max-width:960px)">
-<link rel="stylesheet" href="css/tokens.css?v=16"><link rel="stylesheet" href="css/base.css?v=16"><link rel="stylesheet" href="css/components.css?v=16"><link rel="stylesheet" href="css/pages.css?v=16">
+<link rel="stylesheet" href="css/tokens.css?v=17"><link rel="stylesheet" href="css/base.css?v=17"><link rel="stylesheet" href="css/components.css?v=17"><link rel="stylesheet" href="css/pages.css?v=17">
 </head>
 <body>
 <div id="cabecalho"></div>
@@ -45,7 +45,7 @@
   <section class="secao viab-pos" aria-labelledby="t-vit">
     <span class="viab n">NATIVO · Vitrines + CÓDIGO · abas</span>
     <div class="wrap">
-      <div class="cab-sec"><div><h2 class="h-sec" id="t-vit">Tem Radha para todo presente</h2><p class="lead" style="margin-top:8px">Peças a partir de R$ 49,90, das delicadas às de impacto.</p><div class="faixas"><a href="categoria.html">Até R$ 99,80</a><a href="categoria.html">Até R$ 199,80</a><a href="categoria.html">Até R$ 499,80</a><a href="categoria.html">Todas as ofertas</a></div></div>
+      <div class="cab-sec"><h2 class="h-sec" id="t-vit">O que está saindo agora</h2>
         <div class="setas"><button class="seta" aria-label="Anterior" data-trilho="trilho-vit" data-dir="-1"></button><button class="seta" aria-label="Próximo" data-trilho="trilho-vit" data-dir="1"></button></div></div>
       <div class="abas" role="tablist" aria-label="Vitrines">
         <button class="aba" role="tab" aria-selected="true" data-aba="oferta">Ofertas</button>
@@ -114,8 +114,8 @@
 </main>
 
 <div id="rodape"></div>
-<script src="js/data.js?v=16"></script>
-<script src="js/app.js?v=16"></script>
+<script src="js/data.js?v=17"></script>
+<script src="js/app.js?v=17"></script>
 <script>
 /* Banners */
 $('#hero').innerHTML = '<span class="viab n">NATIVO · Banners (desktop e mobile)</span>' + BANNERS.map((b,i)=>`<a class="hero__slide ${i?'':'on'}" href="${b.link}"><picture><source media="(max-width:960px)" srcset="${b.m}"><img src="${b.d}" alt="${b.alt}" width="1920" height="600" ${i?'loading="lazy"':'fetchpriority="high"'}></picture></a>`).join('')
