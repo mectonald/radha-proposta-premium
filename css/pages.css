@@ -243,3 +243,8 @@
 .corpo__legenda .ver{display:block;font-style:normal;font-size:var(--t-xs);letter-spacing:.06em;max-height:0;opacity:0;overflow:hidden;margin-top:0;border-bottom:1px solid rgba(255,255,255,.8);width:max-content;transition:max-height .35s var(--ease),opacity .35s,margin .35s}
 .corpo__item:hover .ver,.corpo__item:focus-visible .ver{max-height:24px;opacity:1;margin-top:10px}
 @media (hover:none){.corpo__legenda .ver{max-height:24px;opacity:1;margin-top:8px}}
+
+.faixas{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.faixas a{border:1px solid var(--grafite);border-radius:20px;padding:8px 16px;font-size:var(--t-sm);transition:.2s}
+.faixas a:hover{background:var(--grafite);color:var(--porcelana)}
+.faixas a:first-child{background:var(--paloma);border-color:var(--paloma);color:#fff}
