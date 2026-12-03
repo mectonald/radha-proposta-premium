@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/img/natal-paloma-desktop.jpg" media="(min-width:961px)">
 <link rel="preload" as="image" href="assets/img/natal-paloma-mobile.jpg" media="(max-width:960px)">
-<link rel="stylesheet" href="css/tokens.css?v=13"><link rel="stylesheet" href="css/base.css?v=13"><link rel="stylesheet" href="css/components.css?v=13"><link rel="stylesheet" href="css/pages.css?v=13">
+<link rel="stylesheet" href="css/tokens.css?v=14"><link rel="stylesheet" href="css/base.css?v=14"><link rel="stylesheet" href="css/components.css?v=14"><link rel="stylesheet" href="css/pages.css?v=14">
 </head>
 <body>
 <div id="cabecalho"></div>
@@ -112,8 +112,8 @@
 </main>
 
 <div id="rodape"></div>
-<script src="js/data.js?v=13"></script>
-<script src="js/app.js?v=13"></script>
+<script src="js/data.js?v=14"></script>
+<script src="js/app.js?v=14"></script>
 <script>
 /* Banners */
 $('#hero').innerHTML = '<span class="viab n">NATIVO · Banners (desktop e mobile)</span>' + BANNERS.map((b,i)=>`<a class="hero__slide ${i?'':'on'}" href="${b.link}"><picture><source media="(max-width:960px)" srcset="${b.m}"><img src="${b.d}" alt="${b.alt}" width="1920" height="600" ${i?'loading="lazy"':'fetchpriority="high"'}></picture></a>`).join('')
@@ -132,7 +132,7 @@ $$('.seta').forEach(b=>b.innerHTML=ico(b.dataset.dir==='1'?'dir':'esq','ico-s'))
 $('#trilho-paloma').innerHTML=PRODUTOS.filter(p=>p.paloma).map(p=>card(p)).join('');
 
 /* Categorias */
-$('#corpo').innerHTML=CATEGORIAS_DESTAQUE.map(c=>`<a class="corpo__item ${c.alto?'corpo__item--alto':''}" href="categoria.html"><img src="${c.img}" alt="" loading="lazy"><span class="corpo__legenda"><span><b>${c.nome}</b><small>${c.sub}</small></span>${ico('seta')}</span></a>`).join('');
+$('#corpo').innerHTML=CATEGORIAS_DESTAQUE.map(c=>`<a class="corpo__item ${c.alto?'corpo__item--alto':''}" href="categoria.html"><img src="${c.img}" alt="" loading="lazy"><span class="corpo__legenda"><span><b>${c.nome}</b><small>${c.sub}</small><em class="ver">Ver peças</em></span>${ico('seta')}</span></a>`).join('');
 
 /* Vitrine */
 const vit=t=>{$('#trilho-vit').innerHTML=PRODUTOS.filter(p=>p[t]||(t==='oferta'&&!p.paloma&&p.linha==='Semijoia')).slice(0,8).map(p=>card(p)).join('');$$('.aba').forEach(a=>a.setAttribute('aria-selected',a.dataset.aba===t))};
