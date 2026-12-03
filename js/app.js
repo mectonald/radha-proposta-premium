@@ -106,7 +106,7 @@ function montarRodape(){
     <button class="b2b-flut__btn" aria-expanded="false" aria-controls="b2b">${ico('loja','ico-s')}<span>Atacado<span class="txt-long"> e revenda</span></span></button>
     <button class="b2b-flut__x" aria-label="Fechar atalho de atacado">${ico('fechar','ico-s')}</button>
   </div>
-  <div class="ferramentas"><a href="relatorio.html">Relatório</a><button id="btn-pop">Ver popup</button></div>
+  <div class="ferramentas"><span class="opcao-selo">Opção 2</span><a href="relatorio.html">Relatório</a><button id="btn-pop">Ver popup</button></div>
   <div class="veu" id="veu"></div>
   <aside class="sacola" id="sacola" aria-label="Sacola">
     <div class="sacola__topo"><h3>Sua sacola</h3><button class="icone-btn" aria-label="Fechar sacola" data-fecha>${ico('fechar')}</button></div>

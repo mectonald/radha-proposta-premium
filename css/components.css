@@ -203,3 +203,5 @@
   .ferramentas{left:10px;bottom:24px}
   .ferramentas button{height:36px;padding:0 12px;font-size:11px}
 }
+
+.opcao-selo{background:var(--bordo);color:#fff;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:9px 14px;border-radius:22px;text-align:center;box-shadow:var(--sombra)}
