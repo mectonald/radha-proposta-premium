@@ -65,7 +65,7 @@ function montarCabecalho(){
     </div>
     <nav aria-label="Categorias"><ul class="menu viab-pos">${V('n','NATIVO · Menu de categorias')}
       <li><a href="categoria.html" class="destaque">Paloma Bernardi</a>${mega(sub('Semijoias',['Anéis','Braceletes','Brincos','Colares','Conjuntos','Piercings','Pulseiras'])+sub('Moissanite',['Anéis','Braceletes','Brincos','Colares','Piercings','Pingentes','Pulseiras'])+'<div></div>',T_IMG+'moissanites-17882837185122.png','Ver a coleção')}</li>
-      <li><a href="categoria.html">Semijoias</a>${mega(sub('Por tipo',tipos)+sub('Por ocasião',['Dia a dia','Festa','Presentes até R$ 199,80'])+'<div></div>',T_IMG+'cla--ssicas-17882838430756.png','Semijoias')}</li>
+      <li><a href="categoria.html">Semijoias</a>${mega(sub('Por tipo',tipos)+sub('Por ocasião',['Dia a dia','Festa','Presentes'])+'<div></div>',T_IMG+'cla--ssicas-17882838430756.png','Semijoias')}</li>
       <li><a href="categoria.html">Prata 925</a>${mega(sub('Por tipo',['Anéis','Brincos','Colares','Pingentes','Pulseiras'])+'<div></div><div></div>',T_IMG+'prata-925-17882840857224.png','Prata 925')}</li>
       <li><a href="categoria.html">Moissanite</a>${mega(sub('Por tipo',tipos)+'<div></div><div></div>',T_IMG+'best-sellers-17882840565377.png','Moissanite')}</li>
       <li><a href="categoria.html">Coleções</a>${mega(sub('Coleções',['Paloma Bernardi','Pedras Naturais - Nuances'])+'<div></div><div></div>',IMG+'banners/bannermobile-nuances768-960-jpg-1794317481.859.jpeg','Nuances')}</li>

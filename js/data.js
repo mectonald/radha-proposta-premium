@@ -47,7 +47,7 @@ const CATEGORIAS_DESTAQUE = [
 const LINHAS = [
   {img:T_IMG+'moissanites-17882837185122.png', nome:'Moissanite', txt:'Pedra de brilho intenso, cravada em prata 925. Para quem quer uma peça que dure.'},
   {img:T_IMG+'prata-925-17882840857224.png', nome:'Prata 925', txt:'Prata de lei com acabamento polido. Peças leves para usar todos os dias.'},
-  {img:T_IMG+'cla--ssicas-17882838430756.png', nome:'Semijoias', txt:'Banho de ouro ou ródio, com o desenho das tendências da estação e preço acessível.'}
+  {img:T_IMG+'cla--ssicas-17882838430756.png', nome:'Semijoias', txt:'Banho de ouro ou ródio, com o desenho das tendências da estação, para usar e combinar todo dia.'}
 ];
 
 /* Compre Junto: no painel da BW, cada produto recebe as peças e o desconto
