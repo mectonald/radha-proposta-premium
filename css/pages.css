@@ -117,7 +117,7 @@
 .grade-prod{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 24px}
 
 /* =============== PRODUTO =============== */
-.prod{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,5vw,72px);padding:28px 0 64px;align-items:start}
+.prod{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,5vw,72px);padding-top:28px;padding-bottom:64px;align-items:start}
 .galeria{display:grid;grid-template-columns:76px 1fr;gap:14px;position:sticky;top:calc(var(--header-h) + 64px)}
 .galeria__mini{display:grid;gap:10px;align-content:start}
 .galeria__mini button{border:1px solid var(--linha);border-radius:var(--raio-m);background:#fff;aspect-ratio:4/5;overflow:hidden}
@@ -220,7 +220,7 @@
   .filtrar-btn{display:inline-flex}
   #qtd-prod{display:none}
   .grade-prod{grid-template-columns:1fr 1fr;gap:28px 12px}
-  .prod{grid-template-columns:1fr;padding-top:0}
+  .prod{grid-template-columns:1fr;padding-top:0;gap:24px}
   .galeria{grid-template-columns:1fr;position:static;margin:0 calc(var(--margem)*-1)}
   .galeria__mini{grid-auto-flow:column;grid-auto-columns:64px;order:2;padding:0 var(--margem);overflow-x:auto}
   .galeria__principal{border-radius:0}
