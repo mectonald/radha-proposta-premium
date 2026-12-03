@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/img/natal-paloma-desktop.jpg" media="(min-width:961px)">
 <link rel="preload" as="image" href="assets/img/natal-paloma-mobile.jpg" media="(max-width:960px)">
-<link rel="stylesheet" href="css/tokens.css?v=9"><link rel="stylesheet" href="css/base.css?v=9"><link rel="stylesheet" href="css/components.css?v=9"><link rel="stylesheet" href="css/pages.css?v=9">
+<link rel="stylesheet" href="css/tokens.css?v=10"><link rel="stylesheet" href="css/base.css?v=10"><link rel="stylesheet" href="css/components.css?v=10"><link rel="stylesheet" href="css/pages.css?v=10">
 </head>
 <body>
 <div id="cabecalho"></div>
@@ -85,7 +85,7 @@
     <span class="viab i">APPS · Tags de Fretes, Listas de Presentes + NATIVO · Embalagens</span>
     <div class="wrap presente__grade">
       <div><h2 class="h-sec" id="t-pres">Presente certo, na data certa</h2><p class="lead" style="margin-top:12px">Para quem vai presentear no Natal: o site avisa se a peça chega a tempo e deixa embrulhar para presente na hora da compra.</p><a class="btn btn--cheio" style="margin-top:24px" href="categoria.html">Escolher um presente</a></div>
-      <div><p class="nota-opcao"><b>Opção para a Radha avaliar.</b> Embalagem de presente e lista de presentes só entram no site se a marca tiver interesse em oferecer.</p><div class="presente__lista" id="presente"></div></div>
+      <div><p class="nota-opcao"><b>Opção para a Radha avaliar.</b> Embalagem de presente e lista de presentes precisam de uma conversa antes. Cada peça pede uma embalagem diferente (sacola, caixa de anel, caixa de colar), e isso tem que estar bem definido para aparecer certo no carrinho e chegar claro no pedido, sem confundir a cliente nem atrapalhar o fluxo de vendas atual.</p><div class="presente__lista" id="presente"></div></div>
     </div>
   </section>
 
@@ -112,8 +112,8 @@
 </main>
 
 <div id="rodape"></div>
-<script src="js/data.js?v=9"></script>
-<script src="js/app.js?v=9"></script>
+<script src="js/data.js?v=10"></script>
+<script src="js/app.js?v=10"></script>
 <script>
 /* Banners */
 $('#hero').innerHTML = '<span class="viab n">NATIVO · Banners (desktop e mobile)</span>' + BANNERS.map((b,i)=>`<a class="hero__slide ${i?'':'on'}" href="${b.link}"><picture><source media="(max-width:960px)" srcset="${b.m}"><img src="${b.d}" alt="${b.alt}" width="1920" height="600" ${i?'loading="lazy"':'fetchpriority="high"'}></picture></a>`).join('')
