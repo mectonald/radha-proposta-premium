@@ -68,7 +68,7 @@ function montarCabecalho(){
       <li><a href="categoria.html">Semijoias</a>${mega(sub('Por tipo',tipos)+sub('Por ocasião',['Dia a dia','Festa','Presentes até R$ 199,80'])+'<div></div>',T_IMG+'cla--ssicas-17882838430756.png','Semijoias')}</li>
       <li><a href="categoria.html">Prata 925</a>${mega(sub('Por tipo',['Anéis','Brincos','Colares','Pingentes','Pulseiras'])+'<div></div><div></div>',T_IMG+'prata-925-17882840857224.png','Prata 925')}</li>
       <li><a href="categoria.html">Moissanite</a>${mega(sub('Por tipo',tipos)+'<div></div><div></div>',T_IMG+'best-sellers-17882840565377.png','Moissanite')}</li>
-      <li><a href="categoria.html">Nuances</a></li>
+      <li><a href="categoria.html">Coleções</a>${mega(sub('Coleções',['Paloma Bernardi','Pedras Naturais - Nuances'])+'<div></div><div></div>',IMG+'banners/bannermobile-nuances768-960-jpg-1794317481.859.jpeg','Nuances')}</li>
       <li><a href="categoria.html">Acessórios</a></li>
     </ul></nav>
     <div class="busca" id="busca"><div class="wrap"><form role="search" onsubmit="event.preventDefault();location.href='categoria.html'">${ico('busca')}<label class="sr" for="q">Buscar produtos</label><input id="q" placeholder="Busque por anel, colar, moissanite…" autocomplete="off"><button type="button" class="icone-btn" aria-label="Fechar busca" data-busca>${ico('fechar')}</button></form></div></div>
@@ -80,7 +80,7 @@ function montarCabecalho(){
       <details><summary>Moissanite ${ico('mais','ico-s')}</summary><div class="lst">${['Anéis','Braceletes','Brincos','Colares','Piercings','Pingentes','Pulseiras'].map(t=>`<a href="categoria.html">${t}</a>`).join('')}</div></details>
     </details>
     ${['Semijoias','Prata 925','Moissanite'].map(l=>`<details><summary>${l} ${ico('mais')}</summary><div class="lst">${tipos.map(t=>`<a href="categoria.html">${t}</a>`).join('')}</div></details>`).join('')}
-    <details><summary>Nuances ${ico('mais')}</summary><div class="lst"><a href="categoria.html">Pedras naturais</a></div></details>
+    <details><summary>Coleções ${ico('mais')}</summary><div class="lst"><a href="categoria.html">Paloma Bernardi</a><a href="categoria.html">Pedras Naturais - Nuances</a></div></details>
     <details><summary>Acessórios ${ico('mais')}</summary><div class="lst"><a href="categoria.html">Ver tudo</a></div></details>
     <div class="gaveta__pe"><a href="#">${ico('conta')} Entrar ou criar conta</a><a href="${wa('Olá! Quero comprar no atacado da Radha.')}" target="_blank" rel="noopener">${ico('loja')} Atacado</a><a href="${wa('Olá! Quero ser revendedora Radha.')}" target="_blank" rel="noopener">${ico('diamante')} Seja revendedora</a></div>
   </aside>`;
@@ -92,7 +92,7 @@ function montarRodape(){
     <div class="wrap">
       <div class="rodape__grade">
         <div class="rodape__marca"><img src="${IMG}template/logo.png" alt="Radha" width="140" height="28"><p>Semijoias, prata 925 e moissanite. Brilho que se reconhece.</p></div>
-        <div><h4>Comprar</h4><a href="categoria.html">Paloma Bernardi</a><a href="categoria.html">Semijoias</a><a href="categoria.html">Prata 925</a><a href="categoria.html">Moissanite</a><a href="categoria.html">Nuances</a></div>
+        <div><h4>Comprar</h4><a href="categoria.html">Paloma Bernardi</a><a href="categoria.html">Semijoias</a><a href="categoria.html">Prata 925</a><a href="categoria.html">Moissanite</a><a href="categoria.html">Coleções</a></div>
         <div><h4>Ajuda</h4><a href="#">Como comprar</a><a href="#">Política de entrega</a><a href="#">Trocas e devoluções</a><a href="#">Política de privacidade</a><a href="${wa('Olá! Quero comprar no atacado da Radha.')}" target="_blank" rel="noopener">Atacado e revenda</a></div>
         <div><h4>Contato</h4><a href="tel:+5519999899057">(19) 99989-9057</a><a href="${wa('Olá!')}" target="_blank" rel="noopener">WhatsApp (19) 99681-0280</a><a href="mailto:radha@radhajoias.com">radha@radhajoias.com</a><a>Segunda a sexta, 8h30 às 18h</a>
           <div class="pagamentos"><span>Pix</span><span>Visa</span><span>Mastercard</span><span>Elo</span><span>Amex</span></div></div>
