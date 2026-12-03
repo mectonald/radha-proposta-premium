@@ -160,7 +160,7 @@
 
 /* ---------- Modo viabilidade (só na demonstração) ---------- */
 .viab{display:none;position:absolute;z-index:5;top:8px;left:8px;font:600 10px/1 var(--f-texto);letter-spacing:.03em;padding:5px 7px;border-radius:3px;pointer-events:none;white-space:nowrap}
-body.mostrar-viab .viab{display:inline-block}
+
 .viab.n{background:#DFF0E3;color:#1D5E31}
 .viab.c{background:#E3E9F6;color:#22407A}
 .viab.j{background:#F8E7CE;color:#7A4B0F}
@@ -201,6 +201,5 @@ body.mostrar-viab .viab{display:inline-block}
   .b2b-flut__btn .txt-long{display:none}
   .aviso{left:12px;right:12px;max-width:none}
   .ferramentas{left:10px;bottom:24px}
-  .ferramentas a{display:none}
   .ferramentas button{height:36px;padding:0 12px;font-size:11px}
 }

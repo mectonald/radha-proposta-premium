@@ -106,7 +106,7 @@ function montarRodape(){
     <button class="b2b-flut__btn" aria-expanded="false" aria-controls="b2b">${ico('loja','ico-s')}<span>Atacado<span class="txt-long"> e revenda</span></span></button>
     <button class="b2b-flut__x" aria-label="Fechar atalho de atacado">${ico('fechar','ico-s')}</button>
   </div>
-  <div class="ferramentas"><button id="btn-viab" aria-pressed="false">Viabilidade BW</button><a href="relatorio.html">Relatório</a></div>
+  <div class="ferramentas"><a href="relatorio.html">Relatório</a><button id="btn-pop">Ver popup</button></div>
   <div class="veu" id="veu"></div>
   <aside class="sacola" id="sacola" aria-label="Sacola">
     <div class="sacola__topo"><h3>Sua sacola</h3><button class="icone-btn" aria-label="Fechar sacola" data-fecha>${ico('fechar')}</button></div>
@@ -215,7 +215,7 @@ function ligarEventos(){
   const b2b=$('#b2b');
   $('.b2b-flut__btn').onclick=()=>{const on=b2b.classList.toggle('on');$('.b2b-flut__btn').setAttribute('aria-expanded',on)};
   $('.b2b-flut__x').onclick=()=>b2b.remove();
-  $('#btn-viab').onclick=e=>{const on=document.body.classList.toggle('mostrar-viab');e.currentTarget.classList.toggle('on',on);e.currentTarget.setAttribute('aria-pressed',on)};
+  $('#btn-pop').onclick=()=>janela('janela-pop');
 }
 
 /* trilhos com setas */
