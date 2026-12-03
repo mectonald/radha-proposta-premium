@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produto | Radha</title>
+<meta name="theme-color" content="#4E0D17">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<div id="cabecalho"></div>
+<main>
+  <div class="wrap"><nav class="migalha" style="padding-top:20px" aria-label="Você está em" id="migalha"></nav></div>
+  <div class="wrap prod" id="prod"></div>
+
+  <!-- Compre Junto: NATIVO (cadastro do produto › Comprar Junto, com desconto por peça) -->
+  <section class="junto viab-pos" aria-labelledby="t-junto">
+    <span class="viab n">NATIVO · Compre Junto</span>
+    <div class="wrap">
+      <div class="cab-sec"><div><h2 class="h-sec" id="t-junto">Compre junto</h2><p class="lead">Peças que combinam, com desconto quando você leva o conjunto.</p></div></div>
+      <div class="junto__grade" id="junto"></div>
+    </div>
+  </section>
+
+  <!-- Relacionados: NATIVO (produtos relacionados / vinculados) -->
+  <section class="secao viab-pos" aria-labelledby="t-rel">
+    <span class="viab n">NATIVO · Produtos relacionados</span>
+    <div class="wrap">
+      <div class="cab-sec"><h2 class="h-sec" id="t-rel">Você também pode gostar</h2><div class="setas"><button class="seta" aria-label="Anterior" data-trilho="trilho-rel" data-dir="-1"></button><button class="seta" aria-label="Próximo" data-trilho="trilho-rel" data-dir="1"></button></div></div>
+      <div class="trilho" id="trilho-rel"></div>
+    </div>
+  </section>
+</main>
+
+<div class="barra-fixa viab-pos" id="barra-fixa"><span class="viab j" style="top:-22px">CÓDIGO · barra de compra fixa</span></div>
+
+<div class="janela" id="janela-medidas" role="dialog" aria-modal="true" aria-label="Guia de medidas">
+  <div class="janela__caixa rapida viab-pos"><span class="viab n">NATIVO · Tabela de medidas</span>
+    <button class="fechar" aria-label="Fechar" data-fecha-janela></button>
+    <h3 style="font-size:var(--t-xl)">Guia de medidas de anel</h3>
+    <p class="rotulo" style="margin-top:6px">Meça a circunferência interna de um anel que você já usa e compare.</p>
+    <table class="tabela"><thead><tr><th>Aro</th><th>Circunferência</th><th>Diâmetro</th></tr></thead>
+      <tbody><tr><td>12</td><td>52 mm</td><td>16,5 mm</td></tr><tr><td>14</td><td>54 mm</td><td>17,2 mm</td></tr><tr><td>16</td><td>56 mm</td><td>17,8 mm</td></tr><tr><td>18</td><td>58 mm</td><td>18,5 mm</td></tr><tr><td>20</td><td>60 mm</td><td>19,1 mm</td></tr></tbody></table>
+    <p class="rotulo" style="margin-top:10px">Tabela ilustrativa. Na loja, cada produto usa a tabela cadastrada no painel.</p>
+  </div>
+</div>
+
+<div id="rodape"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>
+const id=new URLSearchParams(location.search).get('id')||'an3';
+const p=porId(id)||PRODUTOS[0];
+document.title=p.nome+' | Radha';
+const aro=p.tipo==='anel';
+$('#migalha').innerHTML=`<a href="index.html">Início</a> / <a href="categoria.html">${p.linha==='Semijoia'?'Semijoias':'Moissanite'}</a> / ${p.nome}`;
+$('[data-fecha-janela]',$('#janela-medidas')).innerHTML=ico('fechar');
+
+/* Galeria: na loja, fotos e vídeo vêm do cadastro (Mídia). A demonstração usa a foto real e a campanha como segunda imagem. */
+const fotos=[{s:p.img,c:''}, ...(p.paloma?[{s:'assets/img/natal-paloma-mobile.jpg',c:'cheia'}]:[]), {s:p.img,c:''}];
+let qtd=1;
+$('#prod').innerHTML=`
+ <div class="galeria viab-pos"><span class="viab n">NATIVO · Galeria e vídeo</span>
+   <div class="galeria__mini" role="tablist" aria-label="Fotos">${fotos.map((f,i)=>`<button class="${i?'':'on'}" aria-label="Foto ${i+1}" data-foto="${i}"><img src="${f.s}" alt=""></button>`).join('')}</div>
+   <div class="galeria__principal"><img id="foto-principal" class="${fotos[0].c}" src="${fotos[0].s}" alt="${p.nome}" width="800" height="1000"></div>
+ </div>
+ <div class="pinfo">
+   <div class="viab-pos" style="display:flex;gap:8px;flex-wrap:wrap;min-height:26px">${V('n','NATIVO · Selos')}${p.paloma?'<span class="selo selo--paloma" style="position:static">Paloma Bernardi</span>':''}${p.novo?'<span class="selo" style="position:static">Novo</span>':''}</div>
+   <h1>${p.nome}</h1>
+   <div class="ref">${p.linha} · Ref. ${p.id.toUpperCase()}</div>
+   <div class="preco">${brl(p.preco)}</div>
+   <div class="parc">ou 3x de ${brl(p.preco/3)} sem juros no cartão</div>
+
+   <div class="estoque viab-pos">${V('n','NATIVO · Alerta de estoque com barra')}<b>Últimas unidades</b> · restam poucas peças<div class="estoque__barra"><i></i></div></div>
+
+   ${aro?`<div class="linha-flex" style="margin-top:20px"><span class="rotulo">Aro</span><button class="medida" id="abre-medida">${ico('regua','ico-s')} Guia de medidas</button></div>
+   <div class="opcoes" role="radiogroup" aria-label="Aro">${[12,14,16,18,20].map((a,i)=>`<button class="opcao ${i===1?'sel':''}" role="radio" aria-checked="${i===1}">${a}</button>`).join('')}</div>`:''}
+
+   <div class="comprar">
+     <div class="qtd"><button aria-label="Diminuir" id="q-">${ico('menos','ico-s')}</button><span id="qv">1</span><button aria-label="Aumentar" id="q+">${ico('mais','ico-s')}</button></div>
+     <button class="btn btn--cheio" id="add">Adicionar à sacola</button>
+     <button class="icone-btn ${fav.has(p.id)?'on':''}" data-fav="${p.id}" aria-label="Salvar na lista de desejos" aria-pressed="${fav.has(p.id)}">${ico('coracao')}</button>
+   </div>
+
+   <div class="tag-frete viab-pos">${V('i','APP · Tags de Fretes')}${ico('calendario')}<span>Comprando hoje, chega antes do Natal para o estado de SP.</span></div>
+
+   <div class="frete-sim viab-pos">${V('n','NATIVO · Simulação de frete com previsão')}<div class="campo-acao"><label class="sr" for="cep-p">CEP</label><input id="cep-p" inputmode="numeric" placeholder="Calcule o frete pelo CEP"><button onclick="avisar('Frete fixo R$ 9,90 para SP · previsão aparece aqui')">Calcular</button></div></div>
+
+   <div class="cards-info viab-pos">${V('i','APP · Cards Informativos')}
+     <div>${ico('escudo')}<b>Compra segura</b>Pagamento protegido e site verificado.</div>
+     <div>${ico('troca')}<b>Troca facilitada</b>Conforme a política de trocas da Radha.</div>
+     <div>${ico('laco')}<b>Embale para presente</b>Opção disponível no carrinho.</div>
+   </div>
+
+   <div class="sanfona viab-pos">${V('n','NATIVO · Descrição + CÓDIGO · sanfonas')}
+     <details open><summary>Sobre a peça ${ico('mais','ico-s')}</summary><div class="conteudo"><b>${p.nome.toUpperCase()} - ${p.linha.toUpperCase()}</b><br><br>${p.linha==='Semijoia'?'Banho dourado':'Prata 925 com pedras de moissanite'}</div></details>
+     <details><summary>Especificações ${ico('mais','ico-s')}</summary><div class="conteudo"><dl><dt>Linha</dt><dd>${p.linha}</dd><dt>Tipo</dt><dd>${p.tipo[0].toUpperCase()+p.tipo.slice(1)}</dd><dt>Acabamento</dt><dd>${p.linha==='Semijoia'?'Banho dourado':'Prata 925'}</dd><dt>Medidas</dt><dd>Informadas no cadastro do produto</dd></dl></div></details>
+     <details><summary>Cuidados ${ico('mais','ico-s')}</summary><div class="conteudo">Cuide de seus acessórios Radha com carinho. Após o uso, passe uma flanela seca e macia para remover resíduos e preservar seu brilho, guarde cada acessório separadamente, evitando atritos e possíveis danos.</div></details>
+   </div>
+ </div>`;
+
+$$('[data-foto]').forEach(b=>b.onclick=()=>{const f=fotos[+b.dataset.foto];const im=$('#foto-principal');im.src=f.s;im.className=f.c;$$('[data-foto]').forEach(x=>x.classList.toggle('on',x===b))});
+$$('.opcao').forEach(b=>b.onclick=()=>{$$('.opcao').forEach(x=>{x.classList.remove('sel');x.setAttribute('aria-checked','false')});b.classList.add('sel');b.setAttribute('aria-checked','true')});
+$('#q-').onclick=()=>{qtd=Math.max(1,qtd-1);$('#qv').textContent=qtd};$('#q\\+').onclick=()=>{qtd++;$('#qv').textContent=qtd};
+$('#add').onclick=()=>adicionar(p.id,qtd);
+if($('#abre-medida'))$('#abre-medida').onclick=()=>janela('janela-medidas');
+
+/* Compre Junto */
+const ids=[p.id,...(COMPRE_JUNTO[p.id]||COMPRE_JUNTO.padrao).filter(x=>x!==p.id)].slice(0,3);
+$('#junto').innerHTML=ids.map((j,k)=>{const q=porId(j);return `${k?'<span class="junto__mais" aria-hidden="true">+</span>':''}<label class="junto__item"><input type="checkbox" checked ${k?'':'disabled'} data-j="${j}"><img src="${q.img}" alt=""><span>${q.nome}<b>${brl(q.preco)}</b>${k?`<em>${DESCONTO_JUNTO}% off no conjunto</em>`:'<em style="color:var(--pedra)">Esta peça</em>'}</span></label>`}).join('')+'<div class="junto__total" id="junto-total"></div>';
+const calcJunto=()=>{const sel=$$('[data-j]').filter(i=>i.checked).map(i=>i.dataset.j);$$('[data-j]').forEach(i=>i.closest('.junto__item').classList.toggle('off',!i.checked));
+ const tot=sel.reduce((s,j)=>s+porId(j).preco,0), d=sel.slice(1).reduce((s,j)=>s+porId(j).preco*DESCONTO_JUNTO/100,0);
+ $('#junto-total').innerHTML=`${d?`<s>${brl(tot)}</s>`:''}<strong>${brl(tot-d)}</strong>${d?`<small>Você economiza ${brl(d)} levando o conjunto</small>`:'<small style="color:var(--pedra)">Marque outra peça para ganhar o desconto</small>'}<button class="btn btn--cheio" id="junto-add">Adicionar ${sel.length} ${sel.length>1?'peças':'peça'}</button>`;
+ $('#junto-add').onclick=()=>{sel.forEach(j=>adicionar(j,1,true));descontoJunto+=d;renderSacola();abrir('sacola')}};
+$$('[data-j]').forEach(i=>i.onchange=calcJunto);calcJunto();
+
+/* Relacionados */
+$('#trilho-rel').innerHTML=PRODUTOS.filter(x=>x.id!==p.id&&(x.tipo===p.tipo||x.linha===p.linha)).slice(0,8).map(x=>card(x)).join('');
+$$('.seta').forEach(b=>b.innerHTML=ico(b.dataset.dir==='1'?'dir':'esq','ico-s'));
+ligarSetas();
+
+/* Barra fixa no celular: aparece quando o botão principal sai da tela */
+$('#barra-fixa').insertAdjacentHTML('beforeend',`<img src="${p.img}" alt=""><div><b>${p.nome}</b>${brl(p.preco)}</div><button class="btn btn--cheio" style="min-height:44px">Adicionar</button>`);
+$('#barra-fixa .btn').onclick=()=>adicionar(p.id,qtd);
+new IntersectionObserver(([e])=>$('#barra-fixa').classList.toggle('on',!e.isIntersecting&&e.boundingClientRect.top<0)).observe($('#add'));
+</script>
+</body>
+</html>

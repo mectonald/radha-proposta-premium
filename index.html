@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radha | Semijoias, prata 925 e moissanite</title>
+<meta name="description" content="Semijoias, prata 925 e moissanite da Radha. Coleção de Natal com Paloma Bernardi, frete fixo para SP e parcelamento em até 6x sem juros.">
+<meta name="theme-color" content="#4E0D17">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/natal-paloma-desktop.jpg" media="(min-width:961px)">
+<link rel="preload" as="image" href="assets/img/natal-paloma-mobile.jpg" media="(max-width:960px)">
+<link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<div id="cabecalho"></div>
+
+<main>
+  <!-- Banners: NATIVO (Marketing › Banners, versões desktop e mobile) -->
+  <section class="hero viab-pos" aria-label="Destaques" id="hero"></section>
+
+  <!-- Vantagens: NATIVO (Layout › Miniaturas, até 5 itens com imagem) -->
+  <section class="vantagens viab-pos" aria-label="Vantagens">
+    <span class="viab n">NATIVO · Miniaturas</span>
+    <ul class="wrap" id="vantagens"></ul>
+  </section>
+
+  <!-- Estojo Paloma: CÓDIGO (custom.js, já no ar hoje como carrossel da Paloma) + CSS -->
+  <section class="estojo secao viab-pos" aria-labelledby="t-paloma">
+    <span class="viab j">CÓDIGO · custom.js (já existe) + CSS</span>
+    <div class="wrap estojo__grade">
+      <div>
+        <h2 id="t-paloma"><span>Coleção de Natal</span>Paloma Bernardi</h2>
+        <p>Peças escolhidas para a campanha de fim de ano: dourado intenso, zircônias e volumes que aparecem de longe.</p>
+        <div class="estojo__acoes"><a class="btn btn--claro" href="categoria.html">Ver semijoias</a><a class="btn btn--claro" href="categoria.html">Ver moissanite</a></div>
+      </div>
+      <div>
+        <div class="trilho" id="trilho-paloma"></div>
+        <div class="estojo__nav"><a class="link-sub" href="categoria.html">Ver toda a coleção</a><div class="setas"><button class="seta" aria-label="Anterior" data-trilho="trilho-paloma" data-dir="-1"></button><button class="seta" aria-label="Próximo" data-trilho="trilho-paloma" data-dir="1"></button></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Por onde usar: NATIVO (Categorias em Destaque) + CSS (grade em mosaico, testado no site da Radha) -->
+  <section class="secao viab-pos" aria-labelledby="t-cat">
+    <span class="viab n">NATIVO · Categorias em destaque + CSS</span>
+    <div class="wrap">
+      <div class="cab-sec"><div><h2 class="h-sec" id="t-cat">Comece pelo que você quer usar</h2><p class="lead">Cada categoria abre com filtros por linha, preço e material.</p></div></div>
+      <div class="corpo__grade" id="corpo"></div>
+    </div>
+  </section>
+
+  <!-- Vitrine: NATIVO (Layout › Produtos: Lançamentos, Mais vendidos, Ofertas) + CÓDIGO (abas, testado no site) -->
+  <section class="secao viab-pos" style="padding-top:0" aria-labelledby="t-vit">
+    <span class="viab n">NATIVO · Vitrines + CÓDIGO · abas</span>
+    <div class="wrap">
+      <div class="cab-sec"><h2 class="h-sec" id="t-vit">O que está saindo agora</h2>
+        <div class="setas"><button class="seta" aria-label="Anterior" data-trilho="trilho-vit" data-dir="-1"></button><button class="seta" aria-label="Próximo" data-trilho="trilho-vit" data-dir="1"></button></div></div>
+      <div class="abas" role="tablist" aria-label="Vitrines">
+        <button class="aba" role="tab" aria-selected="true" data-aba="novo">Lançamentos</button>
+        <button class="aba" role="tab" aria-selected="false" data-aba="mais">Mais vendidos</button>
+        <button class="aba" role="tab" aria-selected="false" data-aba="oferta">Ofertas</button>
+      </div>
+      <div class="trilho" id="trilho-vit" role="tabpanel"></div>
+    </div>
+  </section>
+
+  <!-- Linhas: NATIVO (Layout › Tendências, imagem 550x750 + link) + CÓDIGO (legenda abaixo da imagem) -->
+  <section class="linhas secao viab-pos" aria-labelledby="t-lin">
+    <span class="viab n">NATIVO · Tendências + CÓDIGO · legendas</span>
+    <div class="wrap">
+      <div class="cab-sec"><div><h2 class="h-sec" id="t-lin">Três linhas, um jeito de brilhar</h2><p class="lead">Entenda a diferença entre os materiais e escolha o que combina com o seu uso.</p></div></div>
+      <div class="linhas__grade" id="linhas"></div>
+    </div>
+  </section>
+
+  <!-- Editorial: NATIVO (Banners de Coleções / banner com link) -->
+  <a class="editorial viab-pos" href="categoria.html" aria-label="Coleção Nuances, pedras naturais">
+    <span class="viab n">NATIVO · Banner de coleção</span>
+    <picture><source media="(max-width:960px)" srcset="https://radhajoias.bwimg.com.br/radhajoias/banners/bannermobile-nuances768-960-jpg-1794317481.859.jpeg"><img src="https://radhajoias.bwimg.com.br/radhajoias/banners/bannersite-nuances1920-600-jpg-1794317467.2675.jpeg" alt="Nuances: nossa essência, infinitas formas de ser" loading="lazy" width="1920" height="603"></picture>
+  </a>
+
+  <!-- Presentear: APPS da BW (Tags de Fretes, Listas de Presentes) + NATIVO (Embalagens) -->
+  <section class="secao viab-pos" aria-labelledby="t-pres">
+    <span class="viab i">APPS · Tags de Fretes, Listas de Presentes + NATIVO · Embalagens</span>
+    <div class="wrap presente__grade">
+      <div><h2 class="h-sec" id="t-pres">Presente certo, na data certa</h2><p class="lead" style="margin-top:12px">Para quem vai presentear no Natal: o site avisa se a peça chega a tempo e deixa embrulhar para presente na hora da compra.</p><a class="btn btn--cheio" style="margin-top:24px" href="categoria.html">Escolher um presente</a></div>
+      <div class="presente__lista" id="presente"></div>
+    </div>
+  </section>
+
+  <!-- Revenda e atacado: CÓDIGO (custom.js, links para o WhatsApp da Radha) -->
+  <section class="revenda viab-pos" aria-label="Atacado e revenda">
+    <span class="viab j">CÓDIGO · custom.js</span>
+    <div class="revenda__grade" id="revenda"></div>
+  </section>
+
+  <!-- Grupo VIP: NATIVO (Layout › Newsletter com nome e telefone) -->
+  <section class="secao vip viab-pos" aria-labelledby="t-vip">
+    <span class="viab n">NATIVO · Newsletter</span>
+    <div class="wrap">
+      <h2 id="t-vip">Grupo VIP Radha</h2>
+      <p>Lançamentos, reposições e cupons chegam primeiro para quem está na lista.</p>
+      <form onsubmit="event.preventDefault();avisar('Cadastro feito. Bem-vinda ao grupo VIP.')">
+        <label class="sr" for="vn">Nome</label><input class="input" id="vn" placeholder="Nome">
+        <label class="sr" for="ve">E-mail</label><input class="input" id="ve" type="email" placeholder="E-mail" required>
+        <label class="sr" for="vw">WhatsApp</label><input class="input" id="vw" inputmode="tel" placeholder="WhatsApp">
+        <button class="btn btn--cheio">Entrar na lista</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<div id="rodape"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>
+/* Banners */
+$('#hero').innerHTML = '<span class="viab n">NATIVO · Banners (desktop e mobile)</span>' + BANNERS.map((b,i)=>`<a class="hero__slide ${i?'':'on'}" href="${b.link}"><picture><source media="(max-width:960px)" srcset="${b.m}"><img src="${b.d}" alt="${b.alt}" width="1920" height="600" ${i?'loading="lazy"':'fetchpriority="high"'}></picture></a>`).join('')
+  + `<div class="hero__ctrl">${BANNERS.map((b,i)=>`<button aria-label="Banner ${i+1}: ${b.alt}" class="${i?'':'on'}" data-h="${i}"></button>`).join('')}</div>`;
+let hi=0, ht; const irHero=k=>{hi=k;$$('.hero__slide').forEach((s,i)=>s.classList.toggle('on',i===k));$$('.hero__ctrl button').forEach((s,i)=>s.classList.toggle('on',i===k))};
+$$('.hero__ctrl button').forEach(b=>b.onclick=()=>{irHero(+b.dataset.h);clearInterval(ht)});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches) ht=setInterval(()=>irHero((hi+1)%BANNERS.length),6500);
+
+/* Vantagens */
+$('#vantagens').innerHTML=[['caminhao','Frete fixo R$ 9,90','Para todo o estado de SP'],['cartao','Até 6x sem juros','No cartão de crédito'],['presente','Cupom RADHA10','Desconto na primeira compra'],['pino','Enviamos de Limeira','Postagem a partir de SP']].map(([i,t,s])=>`<li>${ico(i)}<span>${t}<small>${s}</small></span></li>`).join('');
+
+/* Setas */
+$$('.seta').forEach(b=>b.innerHTML=ico(b.dataset.dir==='1'?'dir':'esq','ico-s'));
+
+/* Paloma */
+$('#trilho-paloma').innerHTML=PRODUTOS.filter(p=>p.paloma).map(p=>card(p)).join('');
+
+/* Categorias */
+$('#corpo').innerHTML=CATEGORIAS_DESTAQUE.map(c=>`<a class="corpo__item ${c.alto?'corpo__item--alto':''}" href="categoria.html"><img src="${c.img}" alt="" loading="lazy"><span class="corpo__legenda"><span><b>${c.nome}</b><small>${c.sub}</small></span>${ico('seta')}</span></a>`).join('');
+
+/* Vitrine */
+const vit=t=>{$('#trilho-vit').innerHTML=PRODUTOS.filter(p=>p[t]||(t==='oferta'&&!p.paloma&&p.linha==='Semijoia')).slice(0,8).map(p=>card(p)).join('');$$('.aba').forEach(a=>a.setAttribute('aria-selected',a.dataset.aba===t))};
+$$('.aba').forEach(a=>a.onclick=()=>vit(a.dataset.aba)); vit('novo');
+
+/* Linhas */
+$('#linhas').innerHTML=LINHAS.map(l=>`<a class="linha-card" href="categoria.html"><img src="${l.img}" alt="${l.nome}" loading="lazy"><h3>${l.nome}</h3><p>${l.txt}</p><span class="link-sub">Ver ${l.nome.toLowerCase()}</span></a>`).join('');
+
+/* Presentear */
+$('#presente').innerHTML=[['calendario','Chega antes do Natal?','A etiqueta aparece no cálculo do frete e mostra se a entrega acontece antes da data.'],['laco','Embalagem de presente','Escolha embrulhar a peça direto no carrinho, com espaço para recado.'],['lista','Lista de presentes','Monte sua lista e envie para quem vai te presentear.']].map(([i,t,p])=>`<div>${ico(i)}<h4>${t}</h4><p>${p}</p></div>`).join('');
+
+/* Revenda */
+$('#revenda').innerHTML=[
+ ['Compre no atacado','Condições especiais para lojistas que querem ter Radha na vitrine.',['Tabela de preços para atacado','Mix de semijoias, prata e moissanite','Atendimento direto pelo WhatsApp'],'Falar sobre atacado','Olá! Quero comprar no atacado da Radha.'],
+ ['Seja revendedora','Venda peças Radha para suas clientes e monte sua renda com joias.',['Fotos das peças para divulgar','Suporte da equipe Radha','Novidades antes do lançamento'],'Quero revender','Olá! Quero ser revendedora Radha.']
+].map(([t,p,l,b,m])=>`<div class="revenda__bloco"><h3>${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${ico('check')}${x}</li>`).join('')}</ul><a class="btn btn--claro" href="${wa(m)}" target="_blank" rel="noopener">${ico('zap','ico-s')}${b}</a></div>`).join('');
+
+ligarSetas();
+</script>
+</body>
+</html>

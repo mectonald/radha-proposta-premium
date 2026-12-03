@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coleção Paloma Bernardi | Radha</title>
+<meta name="description" content="Coleção de Natal Paloma Bernardi: semijoias e moissanite Radha.">
+<meta name="theme-color" content="#4E0D17">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<div id="cabecalho"></div>
+<main class="wrap">
+  <section class="cat-topo viab-pos">
+    <span class="viab n">NATIVO · Página de categoria</span>
+    <nav class="migalha" aria-label="Você está em"><a href="index.html">Início</a> / Coleções / Paloma Bernardi</nav>
+    <h1>Paloma Bernardi</h1>
+    <p>A coleção de Natal da Radha, em semijoias e moissanite.</p>
+    <div class="subcats" aria-label="Subcategorias"><a class="on" href="#">Tudo</a><a href="#">Semijoias</a><a href="#">Moissanite</a><a href="#">Anéis</a><a href="#">Brincos</a><a href="#">Colares</a><a href="#">Pulseiras</a></div>
+  </section>
+  <div class="cat-corpo">
+    <aside class="filtros viab-pos" id="filtros" aria-label="Filtros">
+      <span class="viab n">NATIVO · Filtros em menu lateral</span>
+      <div class="linha-flex" style="justify-content:space-between;margin-bottom:6px"><b>Filtrar</b><button class="icone-btn filtrar-btn" aria-label="Fechar filtros" data-fecha></button></div>
+      <details open><summary>Linha</summary><label><input type="checkbox" data-f="Semijoia">Semijoias</label><label><input type="checkbox" data-f="Prata 925 com moissanite">Prata 925 com moissanite</label></details>
+      <details open><summary>Tipo</summary><label><input type="checkbox" data-t="anel">Anéis</label><label><input type="checkbox" data-t="brinco">Brincos</label><label><input type="checkbox" data-t="colar">Colares</label><label><input type="checkbox" data-t="pulseira">Pulseiras</label><label><input type="checkbox" data-t="piercing">Piercings</label></details>
+      <details><summary>Preço</summary><label><input type="checkbox">Até R$ 199,80</label><label><input type="checkbox">R$ 200 a R$ 499,80</label><label><input type="checkbox">Acima de R$ 500</label></details>
+      <details><summary>Banho</summary><label><input type="checkbox">Ouro</label><label><input type="checkbox">Ródio</label></details>
+    </aside>
+    <section aria-label="Produtos">
+      <div class="barra-cat viab-pos"><span class="viab n">NATIVO · Ordenação</span>
+        <button class="btn btn--linha filtrar-btn" style="min-height:40px" onclick="abrir('filtros')"><span class="ico-f"></span>Filtrar</button>
+        <span id="qtd-prod"></span>
+        <label><span class="sr">Ordenar por</span><select id="ordem"><option value="rel">Relevância</option><option value="novo">Lançamentos</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option><option value="aval">Melhor avaliado</option></select></label>
+      </div>
+      <div class="grade-prod" id="grade"></div>
+    </section>
+  </div>
+</main>
+<div id="rodape"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script>
+$('#filtros [data-fecha]').innerHTML=ico('fechar');
+$('.ico-f').outerHTML=ico('filtro','ico-s');
+const desenhar=()=>{
+  const fl=$$('[data-f]:checked').map(i=>i.dataset.f), tp=$$('[data-t]:checked').map(i=>i.dataset.t);
+  let l=PRODUTOS.filter(p=>(!fl.length||fl.includes(p.linha))&&(!tp.length||tp.includes(p.tipo)));
+  const o=$('#ordem').value; if(o==='menor')l.sort((a,b)=>a.preco-b.preco); if(o==='maior')l.sort((a,b)=>b.preco-a.preco); if(o==='novo')l.sort((a,b)=>(b.novo|0)-(a.novo|0));
+  $('#grade').innerHTML=l.map(p=>card(p)).join('')||'<p>Nenhuma peça com esses filtros. Tire um filtro para ver mais opções.</p>';
+  $('#qtd-prod').textContent=l.length+' peças';
+};
+$$('#filtros input,#ordem').forEach(i=>i.onchange=desenhar); desenhar();
+</script>
+</body>
+</html>

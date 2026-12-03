@@ -1,0 +1,29 @@
+/* Tokens da proposta "Vitrine de veludo".
+   Fontes: Playfair Display e Inter estão na lista nativa do editor da BW Prime
+   (Layout › Fontes), então não dependem de importação externa na loja real. */
+:root{
+  --porcelana:#FAF9F7;
+  --porcelana-2:#F2EFEB;
+  --grafite:#1D1B1C;
+  --bordo:#4E0D17;
+  --bordo-2:#3A0911;
+  --paloma:#9E1622;
+  --champanhe:#B8975A;
+  --pedra:#857C74;
+  --linha:#E4DFD9;
+  --branco:#FFFFFF;
+
+  --f-display:'Playfair Display',Georgia,serif;
+  --f-texto:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+
+  /* escala tipográfica (razão 1.25) */
+  --t-xs:.75rem;--t-sm:.875rem;--t-md:1rem;--t-lg:1.25rem;--t-xl:1.5625rem;
+  --t-2xl:1.953rem;--t-3xl:2.441rem;--t-4xl:3.052rem;
+
+  --raio-s:2px;--raio-m:4px;
+  --sombra:0 18px 40px -24px rgba(58,9,17,.35);
+  --largura:1240px;
+  --margem:clamp(16px,4vw,40px);
+  --header-h:72px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
