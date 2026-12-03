@@ -23,8 +23,8 @@
 .vantagens small{display:block;color:var(--pedra);font-size:var(--t-xs)}
 
 /* estojo Paloma: o momento de veludo */
-.estojo{background:radial-gradient(120% 140% at 15% 0%,rgba(106,20,32,.86) 0%,rgba(78,13,23,.9) 45%,rgba(58,9,17,.95) 100%),url(../assets/img/natal-paloma-fundo.jpg) left center/cover no-repeat,var(--bordo);color:#F4E9E4;overflow:hidden}
-@media (max-width:960px){.estojo{background:linear-gradient(180deg,rgba(78,13,23,.84) 0,rgba(78,13,23,.9) 60vw,var(--bordo-2) 73vw),url(../assets/img/natal-paloma-fundo-mobile.jpg) center top/100% auto no-repeat,var(--bordo-2);padding-top:64vw}}
+.estojo{background:linear-gradient(90deg,rgba(78,13,23,.42) 0%,rgba(78,13,23,.5) 14%,rgba(78,13,23,.78) 30%,rgba(66,11,20,.93) 48%,rgba(58,9,17,.96) 100%),url(../assets/img/natal-paloma-fundo.jpg) left center/cover no-repeat,var(--bordo);color:#F4E9E4;overflow:hidden}
+@media (max-width:960px){.estojo{background:linear-gradient(180deg,rgba(78,13,23,.45) 0,rgba(78,13,23,.65) 45vw,var(--bordo-2) 73vw),url(../assets/img/natal-paloma-fundo-mobile.jpg) center top/100% auto no-repeat,var(--bordo-2);padding-top:64vw}}
 .estojo__grade{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:clamp(28px,5vw,72px);align-items:center}
 .estojo h2{font-size:clamp(var(--t-3xl),4.6vw,var(--t-4xl));color:#fff}
 .estojo h2 span{display:block;font-size:.42em;letter-spacing:.02em;color:var(--champanhe);font-family:var(--f-texto);margin-bottom:14px}
@@ -239,7 +239,3 @@
 }
 
 .nota-opcao{border:1px dashed var(--champanhe);background:#FBF6EC;color:#5C4A2A;border-radius:var(--raio-m);padding:12px 16px;font-size:var(--t-sm);margin-bottom:14px}
-
-@media (min-width:961px){
-  .estojo .estojo__grade{max-width:none;padding-left:clamp(300px,27vw,460px);padding-right:clamp(24px,4vw,64px);grid-template-columns:minmax(240px,300px) 1fr;gap:clamp(24px,3.5vw,56px)}
-}
