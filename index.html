@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/img/natal-paloma-desktop.jpg" media="(min-width:961px)">
 <link rel="preload" as="image" href="assets/img/natal-paloma-mobile.jpg" media="(max-width:960px)">
-<link rel="stylesheet" href="css/tokens.css?v=4"><link rel="stylesheet" href="css/base.css?v=4"><link rel="stylesheet" href="css/components.css?v=4"><link rel="stylesheet" href="css/pages.css?v=4">
+<link rel="stylesheet" href="css/tokens.css?v=5"><link rel="stylesheet" href="css/base.css?v=5"><link rel="stylesheet" href="css/components.css?v=5"><link rel="stylesheet" href="css/pages.css?v=5">
 </head>
 <body>
 <div id="cabecalho"></div>
@@ -112,8 +112,8 @@
 </main>
 
 <div id="rodape"></div>
-<script src="js/data.js?v=4"></script>
-<script src="js/app.js?v=4"></script>
+<script src="js/data.js?v=5"></script>
+<script src="js/app.js?v=5"></script>
 <script>
 /* Banners */
 $('#hero').innerHTML = '<span class="viab n">NATIVO · Banners (desktop e mobile)</span>' + BANNERS.map((b,i)=>`<a class="hero__slide ${i?'':'on'}" href="${b.link}"><picture><source media="(max-width:960px)" srcset="${b.m}"><img src="${b.d}" alt="${b.alt}" width="1920" height="600" ${i?'loading="lazy"':'fetchpriority="high"'}></picture></a>`).join('')

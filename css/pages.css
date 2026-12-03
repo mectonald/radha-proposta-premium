@@ -230,3 +230,9 @@
   .junto__item:first-child{grid-column:1/-1;display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center}
   .barra-fixa{display:flex}
 }
+@media (max-width:960px){
+  .tem-barra .zap{bottom:84px}
+  .tem-barra .b2b-flut{bottom:88px}
+  .tem-barra .ferramentas{bottom:88px}
+  .tem-barra main{padding-bottom:72px}
+}
